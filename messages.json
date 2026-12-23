@@ -1,0 +1,24 @@
+[
+    {
+        "group_id": -5380183561,
+        "group_name": "Test",
+        "message_id": 34,
+        "sender_id": 8873139050,
+        "sender_name": "Samidillo Ravshanov",
+        "username": "s_ravshanoov",
+        "message_type": "text",
+        "text": "hey, hello",
+        "message_time": "2026-12-23T13:40:02+05:00"
+    },
+    {
+        "group_id": -5380183561,
+        "group_name": "Test",
+        "message_id": 49,
+        "sender_id": 8873139050,
+        "sender_name": "Samidillo Ravshanov",
+        "username": "s_ravshanoov",
+        "message_type": "photo",
+        "text": "",
+        "message_time": "2026-12-23T14:25:43+05:00"
+    }
+]

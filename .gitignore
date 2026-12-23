@@ -1,0 +1,38 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example configuration files
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database
+*.db
+*.sqlite3
+*.sqlite3-journal
+
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+/messages.json/
+messages.json/
+*/messages.json/
+
